@@ -1,0 +1,7 @@
+torch
+transformers
+pandas
+rouge-score
+matplotlib
+gradio
+kagglehub
