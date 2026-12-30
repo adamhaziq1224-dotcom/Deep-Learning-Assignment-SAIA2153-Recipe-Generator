@@ -1,7 +1,7 @@
-"""Owner: Zaed. The three scenarios in Task D(i). Run: python test_app.py models/baseline"""
+"""Owner: Zaed. The three scenarios in Task D(i). Run: python zaed_test_app.py models/baseline"""
 import sys
 
-from generate import InputError, RecipeModel, coverage
+from zaed_generate import InputError, RecipeModel, coverage
 
 CASES = {
     "normal": "chicken, rice, garlic",

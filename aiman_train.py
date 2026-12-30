@@ -1,8 +1,8 @@
 """Owner: Aiman. Fine-tune the model. Change ONE thing per experiment.
 
-Baseline:     python train.py --name baseline
-Experiment 1: python train.py --name shuffle --shuffle
-Experiment 2: python train.py --name low_lr --lr 1e-5
+Baseline:     python aiman_train.py --name baseline
+Experiment 1: python aiman_train.py --name shuffle --shuffle
+Experiment 2: python aiman_train.py --name low_lr --lr 1e-5
 """
 import argparse
 import json

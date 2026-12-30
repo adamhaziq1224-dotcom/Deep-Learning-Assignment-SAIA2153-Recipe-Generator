@@ -1,9 +1,9 @@
-"""Owner: Adam. Run: python app.py --model models/baseline"""
+"""Owner: Adam. Run: python adam_app.py --model models/baseline"""
 import argparse
 
 import gradio as gr
 
-from generate import InputError, RecipeModel, coverage
+from zaed_generate import InputError, RecipeModel, coverage
 
 WARNING = ("AI generated recipes can be wrong or unsafe. Check cooking times, make sure meat "
            "is cooked through, and check ingredients for allergies and dietary rules.")

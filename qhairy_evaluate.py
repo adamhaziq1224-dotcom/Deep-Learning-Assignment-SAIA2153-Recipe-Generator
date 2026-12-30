@@ -1,7 +1,7 @@
 """Owner: Qhairy. Compare the three runs, then test the chosen model once.
 
-Compare on validation data:  python evaluate.py --split val --runs baseline shuffle low_lr
-Final test of the winner:    python evaluate.py --split test --runs <winner>
+Compare on validation data:  python qhairy_evaluate.py --split val --runs baseline shuffle low_lr
+Final test of the winner:    python qhairy_evaluate.py --split test --runs <winner>
 """
 import argparse
 import json
@@ -12,7 +12,7 @@ import pandas as pd
 from rouge_score import rouge_scorer
 
 from common import format_target, set_seed
-from generate import InputError, RecipeModel, coverage
+from zaed_generate import InputError, RecipeModel, coverage
 
 
 def evaluate(run, rows):

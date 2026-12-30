@@ -1,6 +1,6 @@
 """Owner: Idris. Clean, explore and split RecipeNLG.
 
-Run: python prepare_data.py --csv path/to/recipes.csv --sample 20000
+Run: python idris_prepare_data.py --csv path/to/recipes.csv --sample 20000
 (Download the CSV from Kaggle first: paultimothymooney/recipenlg)
 """
 import argparse
